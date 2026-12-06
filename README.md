@@ -1,41 +1,43 @@
 # Sistema de Registro e Acompanhamento de Chamados de TI
 
-MVP acadêmico desenvolvido com Python, Flask, HTML, CSS e SQLite para registrar e acompanhar solicitações de suporte técnico.
+MVP acadêmico desenvolvido com **Python e Flask** para registrar, organizar e acompanhar solicitações de suporte técnico.
 
-## Objetivo
+O sistema permite cadastrar chamados, consultar solicitações e atualizar informações como prioridade e status, demonstrando a aplicação prática de conceitos de desenvolvimento web e organização de dados.
 
-Facilitar o registro e o acompanhamento de chamados de TI, permitindo organizar solicitações e consultar seus respectivos status e prioridades.
+## Objetivo do projeto
+
+Desenvolver uma aplicação web que facilite o controle de solicitações de suporte de TI, centralizando o registro dos chamados e permitindo acompanhar seu andamento.
 
 ## Funcionalidades
 
 - Cadastro de chamados com título, descrição e prioridade de 1 a 5.
 - Registro automático da data de criação.
-- Definição do status inicial como **Aberto**.
+- Definição automática do status inicial como **Aberto**.
 - Listagem dos chamados cadastrados.
 - Pesquisa e filtragem de chamados.
-- Atualização da prioridade e do status.
-- Armazenamento dos dados em banco SQLite.
+- Edição da prioridade e do status.
+- Armazenamento dos dados utilizando SQLite.
 - Interface web responsiva.
 
 ## Tecnologias utilizadas
 
-- Python
-- Flask
-- SQLite
-- HTML5
-- CSS3
-- Git e GitHub
+| Tecnologia | Aplicação no projeto |
+|---|---|
+| Python | Linguagem principal |
+| Flask | Desenvolvimento da aplicação web |
+| SQLite | Armazenamento dos dados |
+| HTML5 | Estrutura das páginas |
+| CSS3 | Estilização da interface |
+| Git e GitHub | Versionamento e hospedagem do código |
 
 ## Requisitos
 
 - Python 3.11 ou superior.
-- Git (opcional, para versionamento do projeto).
+- Git (opcional, para clonar e versionar o projeto).
 
-## Como executar o projeto
+## Como executar localmente
 
-### 1. Obter os arquivos
-
-Clone o repositório:
+### 1. Clonar o repositório
 
 ```bash
 git clone https://github.com/danielpintorocha10-code/sistema-chamados-ti.git
@@ -44,63 +46,59 @@ cd sistema-chamados-ti
 
 ### 2. Criar um ambiente virtual
 
-No Windows:
+No Windows, execute:
 
 ```powershell
 python -m venv .venv
 ```
 
-Ative o ambiente:
+### 3. Ativar o ambiente virtual
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-### 3. Instalar as dependências
+### 4. Instalar as dependências
 
 ```powershell
 python -m pip install -r requirements.txt
 ```
 
-### 4. Iniciar a aplicação
+### 5. Executar a aplicação
 
 ```powershell
 python app.py
 ```
 
-### 5. Acessar no navegador
+### 6. Acessar o sistema
 
-Abra:
+Abra o navegador e acesse:
 
 http://127.0.0.1:5000
 
-O banco de dados SQLite é criado localmente pela aplicação quando necessário.
+O banco de dados SQLite é criado localmente pela aplicação quando necessário. O arquivo do banco não é enviado ao repositório, conforme configuração do `.gitignore`.
 
 ## Estrutura do projeto
 
 ```text
 sistema-chamados-ti/
-├── app.py
-├── requirements.txt
-├── README.md
-├── .gitignore
-├── chamados.db
+├── .github/
+│   └── workflows/
 ├── static/
-│   └── style.css
-└── templates/
-    ├── base.html
-    ├── index.html
-    ├── form.html
-    ├── editar.html
-    └── 404.html
+├── templates/
+├── tests/
+├── .gitignore
+├── README.md
+├── app.py
+└── requirements.txt
 ```
-
-**Observação:** `chamados.db` é um arquivo local e está excluído do versionamento pelo `.gitignore`.
 
 ## Contexto acadêmico
 
-Este projeto é um MVP acadêmico de um sistema de registro e acompanhamento de chamados de TI. Seu propósito é aplicar conhecimentos de desenvolvimento web, organização de dados e controle de versão.
+Este projeto foi desenvolvido como um MVP acadêmico, com o objetivo de aplicar conhecimentos de programação em Python, desenvolvimento web, manipulação de banco de dados e controle de versão.
+
+A proposta é representar um cenário de suporte técnico no qual as solicitações precisam ser registradas, organizadas e acompanhadas.
 
 ## Repositório
 
-https://github.com/danielpintorocha10-code/sistema-chamados-ti
+[GitHub - Sistema de Registro e Acompanhamento de Chamados de TI](https://github.com/danielpintorocha10-code/sistema-chamados-ti)
